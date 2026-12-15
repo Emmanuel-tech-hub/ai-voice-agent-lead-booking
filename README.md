@@ -119,6 +119,8 @@ The same pattern (qualify → route → book) runs in agents I have delivered fo
 
 *Client code and data are private. This repo is a clean demo built from scratch, with a fictional business.*
 
+🎙️ Built by a **certified Voice AI developer** (AI Workshop × Retell AI, 2026). [See the certificate](https://github.com/Emmanuel-tech-hub#certifications).
+
 ---
 
 <p align="center">
