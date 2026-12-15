@@ -123,5 +123,5 @@ The same pattern (qualify → route → book) runs in agents I have delivered fo
 
 <p align="center">
 Built by <a href="https://github.com/Emmanuel-tech-hub"><b>Emmanuel Nyong</b></a>, AI automation for lead capture, follow-up and voice agents · English &amp; French<br>
-Want this for your business? Get in touch through my <a href="https://github.com/Emmanuel-tech-hub">GitHub profile</a>.
+Want this for your business? Message me on <a href="https://www.linkedin.com/in/emmanuel-nyong-24399638b">LinkedIn</a>.
 </p>
