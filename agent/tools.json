@@ -1,0 +1,51 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "qualify_lead",
+      "description": "Score the caller and decide the next step. Call once you know their intent and whatever of budget, timeline, financing and area they have shared.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "intent": { "type": "string", "enum": ["buy", "sell", "rent", "unknown"] },
+          "budget": { "type": "number", "description": "Budget in the business currency, if given" },
+          "timeline_months": { "type": "number", "description": "Months until they want to move" },
+          "financing_ready": { "type": "boolean" },
+          "area": { "type": "string" }
+        },
+        "required": ["intent"]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "check_availability",
+      "description": "Get up to 3 free meeting slots for a day.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "day": { "type": "string", "description": "YYYY-MM-DD, 'today' or 'tomorrow'" }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "book_appointment",
+      "description": "Book a confirmed slot after reading the details back to the caller.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "phone": { "type": "string" },
+          "email": { "type": "string" },
+          "slot": { "type": "string", "description": "Slot exactly as returned by check_availability" },
+          "tier": { "type": "string", "enum": ["hot", "warm", "cold"] }
+        },
+        "required": ["name", "phone", "slot"]
+      }
+    }
+  }
+]

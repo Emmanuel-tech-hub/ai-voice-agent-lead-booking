@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="280" viewBox="0 0 1280 280" role="img" aria-label="Voice Agent: Qualify &amp; Book">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b18"/>
+      <stop offset="1" stop-color="#121a3a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.45" r="0.5">
+      <stop offset="0" stop-color="#818cf8" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="link" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f472b6"/>
+      <stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f472b6"/>
+      <stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="280" rx="18" fill="url(#bg)"/>
+  <g stroke="#ffffff" stroke-opacity="0.035" stroke-width="1">
+    <line x1="0" y1="0" x2="0" y2="280" />
+    <line x1="64" y1="0" x2="64" y2="280" />
+    <line x1="128" y1="0" x2="128" y2="280" />
+    <line x1="192" y1="0" x2="192" y2="280" />
+    <line x1="256" y1="0" x2="256" y2="280" />
+    <line x1="320" y1="0" x2="320" y2="280" />
+    <line x1="384" y1="0" x2="384" y2="280" />
+    <line x1="448" y1="0" x2="448" y2="280" />
+    <line x1="512" y1="0" x2="512" y2="280" />
+    <line x1="576" y1="0" x2="576" y2="280" />
+    <line x1="640" y1="0" x2="640" y2="280" />
+    <line x1="704" y1="0" x2="704" y2="280" />
+    <line x1="768" y1="0" x2="768" y2="280" />
+    <line x1="832" y1="0" x2="832" y2="280" />
+    <line x1="896" y1="0" x2="896" y2="280" />
+    <line x1="960" y1="0" x2="960" y2="280" />
+    <line x1="1024" y1="0" x2="1024" y2="280" />
+    <line x1="1088" y1="0" x2="1088" y2="280" />
+    <line x1="1152" y1="0" x2="1152" y2="280" />
+    <line x1="1216" y1="0" x2="1216" y2="280" />
+    <line x1="1280" y1="0" x2="1280" y2="280" />
+    <line x1="0" y1="0" x2="1280" y2="0" />
+    <line x1="0" y1="64" x2="1280" y2="64" />
+    <line x1="0" y1="128" x2="1280" y2="128" />
+    <line x1="0" y1="192" x2="1280" y2="192" />
+    <line x1="0" y1="256" x2="1280" y2="256" />
+  </g>
+  <rect width="1280" height="280" rx="18" fill="url(#glow)"/>
+  <g>
+    <path d="M900,110 C955.0,110 955.0,70 1010,70" stroke="url(#link)" stroke-width="2" fill="none" opacity="0.8"/>
+    <path d="M900,110 C955.0,110 955.0,170 1010,170" stroke="url(#link)" stroke-width="2" fill="none" opacity="0.8"/>
+    <path d="M1010,70 C1065.0,70 1065.0,120 1120,120" stroke="url(#link)" stroke-width="2" fill="none" opacity="0.8"/>
+    <path d="M1010,170 C1065.0,170 1065.0,120 1120,120" stroke="url(#link)" stroke-width="2" fill="none" opacity="0.8"/>
+    <path d="M1120,120 C1165.0,120 1165.0,70 1210,70" stroke="url(#link)" stroke-width="2" fill="none" opacity="0.8"/>
+    <path d="M1120,120 C1165.0,120 1165.0,200 1210,200" stroke="url(#link)" stroke-width="2" fill="none" opacity="0.8"/>
+    <circle cx="900" cy="110" r="15" fill="#f472b6" opacity="0.14"/>
+    <circle cx="900" cy="110" r="7" fill="#f472b6"/>
+    <circle cx="1010" cy="70" r="15" fill="#818cf8" opacity="0.14"/>
+    <circle cx="1010" cy="70" r="7" fill="#818cf8"/>
+    <circle cx="1010" cy="170" r="15" fill="#f472b6" opacity="0.14"/>
+    <circle cx="1010" cy="170" r="7" fill="#f472b6"/>
+    <circle cx="1120" cy="120" r="15" fill="#818cf8" opacity="0.14"/>
+    <circle cx="1120" cy="120" r="7" fill="#818cf8"/>
+    <circle cx="1210" cy="70" r="15" fill="#f472b6" opacity="0.14"/>
+    <circle cx="1210" cy="70" r="7" fill="#f472b6"/>
+    <circle cx="1210" cy="200" r="15" fill="#818cf8" opacity="0.14"/>
+    <circle cx="1210" cy="200" r="7" fill="#818cf8"/>
+  </g>
+  <rect x="64" y="70" width="56" height="4" rx="2" fill="url(#bar)"/>
+  <text x="64" y="104" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="2.5" fill="#f472b6">DEMO · INBOUND AI VOICE AGENT</text>
+  <text x="62" y="166" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="#f8fafc">Voice Agent: Qualify &amp; Book</text>
+  <text x="64" y="208" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#cbd5e1">Answers the call, qualifies the lead, books the meeting</text>
+</svg>
